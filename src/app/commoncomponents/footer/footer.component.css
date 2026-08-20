@@ -1,0 +1,17 @@
+footer{
+    display: flex;
+
+}
+a{
+    color: #777;
+    display: block;
+    font-size: 1.2rem;
+    padding: 5px 0px;
+}
+.row{
+    display: flex;
+    padding: opx 70px;
+}
+.col{
+    padding: 20px 110px;
+}

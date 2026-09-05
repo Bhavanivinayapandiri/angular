@@ -33,6 +33,9 @@ import { UsTvDramaComponent } from './navigatingcomponents/onlyonnetflix/us-tv-d
 import { NewOnNetflixComponent } from './navigatingcomponents/onlyonnetflix/new-on-netflix/new-on-netflix.component';
 import { ActionThrillersComponent } from './navigatingcomponents/onlyonnetflix/action-thrillers/action-thrillers.component';
 import { TvDramediesComponent } from './navigatingcomponents/onlyonnetflix/tv-dramedies/tv-dramedies.component';
+import { InternationalTvShowsComponent } from './navigatingcomponents/onlyonnetflix/international-tv-shows/international-tv-shows.component';
+import { SuspensefulMoviesComponent } from './navigatingcomponents/onlyonnetflix/suspenseful-movies/suspenseful-movies.component';
+import { FanstasyTvShowsComponent } from './navigatingcomponents/onlyonnetflix/fanstasy-tv-shows/fanstasy-tv-shows.component';
 
 @NgModule({
   declarations: [
@@ -66,7 +69,10 @@ import { TvDramediesComponent } from './navigatingcomponents/onlyonnetflix/tv-dr
     UsTvDramaComponent,
     NewOnNetflixComponent,
     ActionThrillersComponent,
-    TvDramediesComponent
+    TvDramediesComponent,
+    InternationalTvShowsComponent,
+    SuspensefulMoviesComponent,
+    FanstasyTvShowsComponent
   ],
   imports: [
     BrowserModule,
